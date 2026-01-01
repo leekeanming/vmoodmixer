@@ -1,0 +1,32 @@
+html, body, #app {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #6d77ff 0%, #c9d8ff 50%, #f6f7ff 100%);
+  background-attachment: fixed;
+  color: var(--text-color);
+}
+
+:root {
+  --background-color: #ffffff;
+  --text-color: #000000;
+  --primary-color: #5c5cff;
+  /* ...other CSS vars like accent colors can be added */
+}
+[data-theme="sunny"] {
+  --background-color: #fff5c4;   /* sunny: light warm yellow */
+  --text-color: #533f03;
+  --primary-color: #ffb400;     /* e.g., a bright sunshine color */
+}
+[data-theme="stormy"] {
+  --background-color: #2f3244;   /* stormy: dark bluish gray */
+  --text-color: #eceff4;
+  --primary-color: #526caa;     /* a moody blue */
+}
+[data-theme="calm"] {
+  --background-color: #d7f0f5;   /* calm: pale blue */
+  --text-color: #083B4C;
+  --primary-color: #45b8d8;     /* a soft teal */
+}
